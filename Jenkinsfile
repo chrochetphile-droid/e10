@@ -4,7 +4,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "student-demo-app"
-        PATH = "C:\\Users\\RAKSHA M P\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
+       PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
     }
 
     stages {
@@ -16,7 +16,7 @@ pipeline {
 
         stage('Application Build & Test') {
             steps {
-                bat 'python -m py_compile app.py'
+               bat '"C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" -m py_compile app.py'
             }
         }
 
